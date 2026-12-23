@@ -62,7 +62,7 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
-      - uses: j178/prek-action@v3.1.0
+      - uses: j178/prek-action@v3.1.2
         with:
           prek-version: 0.5.10
 
@@ -71,7 +71,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       # Builds the flake package (running the tests again inside the Nix
       # build), so a stale vendorHash in flake.nix is caught here.
       - name: nix build
